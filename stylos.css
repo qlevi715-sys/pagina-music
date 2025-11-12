@@ -1,0 +1,237 @@
+ body {
+      background-color: #0f172a;
+      color: #f1f5f9;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .navbar {
+      background-color: #1e3a8a;
+    }
+
+    .navbar a {
+      color: #fff !important;
+      font-weight: 500;
+    }
+
+    .navbar a:hover {
+      color: #93c5fd !important;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #1e40af);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .album-card {
+      background-color: #1e293b;
+      border: none;
+      border-radius: 15px;
+      color: #f8fafc;
+      transition: transform 0.3s ease;
+    }
+
+    .album-card:hover {
+      transform: scale(1.03);
+    }
+
+    .album-card img {
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+
+    .btn-custom {
+      background-color: #1e40af;
+      color: #fff;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background-color: #3b82f6;
+    }
+
+    footer {
+      background-color: #1e3a8a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+    }
+
+    iframe {
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    }
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Levi Beats - Música</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      background-color: #0f172a;
+      color: #f1f5f9;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .navbar {
+      background-color: #1e3a8a;
+    }
+
+    .navbar a {
+      color: #fff !important;
+      font-weight: 500;
+    }
+
+    .navbar a:hover {
+      color: #93c5fd !important;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #1e40af);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .album-card {
+      background-color: #1e293b;
+      border: none;
+      border-radius: 15px;
+      color: #f8fafc;
+      transition: transform 0.3s ease;
+    }
+
+    .album-card:hover {
+      transform: scale(1.03);
+    }
+
+    .album-card img {
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+
+    .btn-custom {
+      background-color: #1e40af;
+      color: #fff;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background-color: #3b82f6;
+    }
+
+    footer {
+      background-color: #1e3a8a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 20px;
+    }
+
+    iframe {
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">🎶 Levi Beats</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#albumes">Álbumes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#videos">Videos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Encabezado -->
+  <header id="inicio">
+    <h1 class="fw-bold">Levi Beats</h1>
+    <p class="lead">Productor Musical & DJ | Electrónica | Trap | Lo-Fi</p>
+    <a href="#albumes" class="btn btn-custom mt-3">Explorar música</a>
+  </header>
+
+  <!-- Sección Álbumes -->
+  <section id="albumes" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4 text-light">🎧 Últimos Álbumes</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card album-card h-100">
+            <img src="https://i.imgur.com/tw0eKh3.jpg" class="card-img-top" alt="Álbum Midnight Vibes">
+            <div class="card-body">
+              <h5 class="card-title">🌌 Midnight Vibes</h5>
+              <p class="card-text">Un viaje nocturno con sonidos electrónicos y Lo-Fi.</p>
+              <button class="btn btn-custom" onclick="alert('Escuchando Midnight Vibes 🎵')">Escuchar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card album-card h-100">
+            <img src="https://i.imgur.com/gbfV81r.jpg" class="card-img-top" alt="Álbum Trap Life">
+            <div class="card-body">
+              <h5 class="card-title">🔥 Trap Life</h5>
+              <p class="card-text">Beats potentes y estilo urbano.</p>
+              <button class="btn btn-custom" onclick="alert('Reproduciendo Trap Life 🔥')">Escuchar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card album-card h-100">
+            <img src="https://i.imgur.com/7F5g2uN.jpg" class="card-img-top" alt="Álbum Chill Dreams">
+            <div class="card-body">
+              <h5 class="card-title">💤 Chill Dreams</h5>
+              <p class="card-text">Lo-Fi relajante para tus momentos tranquilos.</p>
+              <button class="btn btn-custom" onclick="alert('Reproduciendo Chill Dreams 🌙')">Escuchar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Videos -->
+  <section id="videos" class="py-5 bg-dark text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-light">🎬 Videos Destacados</h2>
+      <p class="text-secondary mb-4">Disfruta de mis últimos lanzamientos en YouTube:</p>
+      <iframe src="https://www.youtube.com/embed/ScMzIvxBSi4" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Sección Contacto -->
+  <section id="contacto" class="py-5 text-center">
+    <div class="container">
+      <h2 class="fw-bold mb-4 text-light">📩 Contáctame</h2>
+      <p>Puedes escribirme para colaboraciones o contrataciones:</p>
+      <p class="fw-bold">levibeats@example.com</p>
+      <button class="btn btn-custom" onclick="alert('Gracias por tu mensaje 🎤')">Enviar mensaje</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Levi Beats - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
